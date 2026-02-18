@@ -1,0 +1,14 @@
+{
+  "agent_name": "Documentation Generator Agent",
+  "agent_id": "69956c93f73b5d7f4470d3a1",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "documentation_draft": "string - The full markdown documentation draft",
+    "doc_type": "string - Type of documentation: api_docs, readme, or architecture",
+    "template_name": "string - Name of the template structure used",
+    "sections": "array of strings - Section titles in the documentation",
+    "summary": "string - Brief summary of what was documented"
+  }
+}

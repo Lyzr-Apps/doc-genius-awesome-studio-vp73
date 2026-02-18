@@ -1,0 +1,26 @@
+{
+  "agent_name": "Documentation Generator Agent",
+  "agent_id": "69956c93f73b5d7f4470d3a1",
+  "description": "Analyzes code changes/descriptions, identifies documentation type, selects appropriate template structure, and generates a comprehensive draft including endpoints, parameters, setup steps, or architecture diagrams as applicable",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "documentation_draft": "string",
+    "doc_type": "string",
+    "template_name": "string",
+    "sections": [
+      "string"
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "documentation_draft": "The full markdown documentation draft",
+    "doc_type": "Type of documentation: api_docs, readme, or architecture",
+    "template_name": "Name of the template structure used",
+    "sections": [
+      "sample string"
+    ],
+    "summary": "Brief summary of what was documented"
+  }
+}

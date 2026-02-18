@@ -1,0 +1,52 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Developer Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "doc_generator_agent",
+      "type": "Agent",
+      "label": "Documentation Generator Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "doc_finalizer_agent",
+      "type": "Agent",
+      "label": "Documentation Finalizer Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Final Documentation",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "doc_generator_agent"
+    },
+    {
+      "source": "doc_generator_agent",
+      "target": "doc_finalizer_agent"
+    },
+    {
+      "source": "doc_finalizer_agent",
+      "target": "output_node"
+    }
+  ],
+  "agents": {
+    "doc_generator_agent": {
+      "agent_id": "69956c93f73b5d7f4470d3a1",
+      "name": "Documentation Generator Agent"
+    },
+    "doc_finalizer_agent": {
+      "agent_id": "69956c829ea5d131697dfa76",
+      "name": "Documentation Finalizer Agent"
+    }
+  }
+}

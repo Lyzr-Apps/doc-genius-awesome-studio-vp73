@@ -1,0 +1,14 @@
+{
+  "agent_name": "Documentation Finalizer Agent",
+  "agent_id": "69956c829ea5d131697dfa76",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "final_document": "string - The finalized, formatted markdown document ready for export",
+    "version_info": "object with version, date, author fields",
+    "formatting_changes": "array of strings - Formatting changes applied",
+    "word_count": "number - Approximate word count",
+    "status": "string - Either finalized or needs_review"
+  }
+}

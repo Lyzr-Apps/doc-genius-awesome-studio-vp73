@@ -1,0 +1,16 @@
+{
+  "agents": {
+    "doc_generator_agent": {
+      "agent_id": "69956c93f73b5d7f4470d3a1",
+      "name": "Documentation Generator Agent",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5"
+    },
+    "doc_finalizer_agent": {
+      "agent_id": "69956c829ea5d131697dfa76",
+      "name": "Documentation Finalizer Agent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    }
+  }
+}

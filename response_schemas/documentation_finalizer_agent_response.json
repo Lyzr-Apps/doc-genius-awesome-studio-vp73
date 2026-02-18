@@ -1,0 +1,42 @@
+{
+  "agent_name": "Documentation Finalizer Agent",
+  "agent_id": "69956c829ea5d131697dfa76",
+  "description": "Takes the approved draft, applies consistent formatting rules, adds version metadata (version number, date, author), ensures structural consistency across doc types, and produces final export-ready markdown output",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "final_document": "string",
+    "version_info": {
+      "version": "string",
+      "date": "string",
+      "author": "string"
+    },
+    "formatting_changes": [
+      "string"
+    ],
+    "word_count": "number",
+    "status": "string"
+  },
+  "example_response": {
+    "final_document": "The finalized, formatted markdown document ready for export",
+    "version_info": {
+      "version": "sample string",
+      "date": "sample string",
+      "author": "sample string"
+    },
+    "formatting_changes": [
+      "sample string"
+    ],
+    "word_count": 0,
+    "status": "Either finalized or needs_review"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}
